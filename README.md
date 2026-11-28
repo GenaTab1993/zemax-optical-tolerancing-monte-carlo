@@ -98,3 +98,9 @@ zemax-optical-tolerancing-monte-carlo/
    ```bash
    python analyze_monte_carlo.py
    ```
+---
+
+## 6. Full Electro-Optics Engineering Portfolio
+For complete optical design reports, acceptance test procedure (ATP) logs, thermal wavefront analyses, and multi-system validation documentation across additional projects, view the full portfolio:
+
+* **[Engineering Portfolio – Genady Tabachnik (Google Docs)](https://docs.google.com/document/d/1Tb6pgupiTu2QQavw6dolYQGQl6Y3FALmsouG02qJByU/edit?tab=t.0)**
