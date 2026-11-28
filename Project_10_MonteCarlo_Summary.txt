@@ -1,0 +1,41 @@
+================================================================
+  PROJECT 10: OPTICAL TOLERANCING & MONTE CARLO SUMMARY REPORT
+================================================================
+Source Dataset          : Monte_Carlo_Tolerancing_Resuts_Project 10.txt
+Monte Carlo Trials (N)  : 100
+Target Spec Threshold   : <= 235.00 um (RMS Spot Radius)
+----------------------------------------------------------------
+1. OPTICAL PERFORMANCE STATISTICS (POST-COMPENSATION)
+----------------------------------------------------------------
+Nominal RMS Spot Radius : 231.89 um
+Mean RMS Spot Radius    : 232.07 um (Shift: +0.18 um)
+Standard Deviation (1s) : 0.96 um
+Best Trial (Minimum)    : 230.16 um (MC_39)
+Worst Trial (Maximum)   : 234.56 um (MC_73)
+90th Percentile Yield   : 233.49 um
+95th Percentile Yield   : 233.77 um
+Production Yield        : 100.0%
+----------------------------------------------------------------
+2. MECHANICAL COMPENSATOR TRAVEL (BACK FOCUS - SURFACE 5)
+----------------------------------------------------------------
+Nominal Back Focus      : 2.327 mm
+Minimum Back Focus      : 2.091 mm (-0.236 mm)
+Maximum Back Focus      : 2.560 mm (+0.233 mm)
+Required Axial Travel   : -0.236 mm to +0.233 mm
+----------------------------------------------------------------
+3. TOP 5 SENSITIVITY DRIVERS - RESIDUAL SPOT SIZE (CORRELATION r)
+----------------------------------------------------------------
+  TRAD_S2        : r = +0.657
+  TRAD_S4        : r = -0.367
+  TRAD_S5        : r = +0.365
+  TSTX_S3        : r = +0.289
+  TSTX_S1        : r = -0.259
+----------------------------------------------------------------
+4. TOP 5 SENSITIVITY DRIVERS - FOCUS COMPENSATION (CORRELATION r)
+----------------------------------------------------------------
+  TRAD_S2        : r = +0.613
+  TRAD_S3        : r = -0.460
+  TIND_S1        : r = -0.386
+  TTHI_S2        : r = +0.349
+  TSDX_S3        : r = -0.271
+================================================================
