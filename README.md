@@ -28,6 +28,7 @@ Industrial precision-grade fabrication and alignment tolerances were assigned ac
 * **Statistical Distribution:** Normal (Gaussian), N = 100 Monte Carlo trials with active Damped Least Squares (`DLS`) back-focus optimization per trial.
 
 ![Zemax Tolerance Data Editor](images/tolerance_data_editor.png)
+
 *Figure 1: Ansys Zemax Tolerance Data Editor (TDE) configuration, showing active back-focus compensation on Surface 5 (`COMP`) alongside precision-grade radius, thickness, and alignment tolerances.*
 
 ---
@@ -61,12 +62,14 @@ Linear correlation analysis across all 50 tolerance operands in Python independe
 3. **Doublet Surface Tilts (`TSTX_S3`, r = +0.289; `TSTX_S1`, r = -0.259):** Main drivers of asymmetric off-axis coma that cannot be compensated by axial sensor translation alone.
 
 ![Zemax Worst Offenders and RSS Report](images/tolerancing_results_summary.png)
+
 *Figure 2: Native Ansys Zemax Tolerance Analysis Report excerpt showing sensitivity Worst Offenders, analytical Root-Sum-Square (RSS) estimate, and Surface 5 compensator statistics.*
 
 ---
 
 ## 4. Visual Statistical Dashboard
 ![Monte Carlo Statistical Analysis](images/Project_10_MonteCarlo_Analysis.png)
+
 *Figure 3: Three-panel Python post-processing summary (N = 100 trials), illustrating (left) post-compensation RMS spot radius distribution against the 235.0 µm specification ceiling, (center) required axial back-focus compensator travel, and (right) dominant sensitivity drivers ranked by Pearson correlation coefficient.*
 
 ---
